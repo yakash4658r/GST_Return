@@ -1,0 +1,13 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.indiafilings.com	TRUE	/	FALSE	1999999999	__cf_bm	Zh8.QEQdUc5NbcQtO9q95MEXqV6CCvItSHjvlzSXNV8-1779904362.986891-1.0.1.1-KIQ4okdgZB58iCjvc3iy4Q.xyav0HRJsy185Kn2XDDlG2APJfEBXrsiocPixBkDSTB_fNZnHCjHEgpvnCOrsxedjxFS.yhyYcxTO1X.uWnVzGoKzBJaBw3ZUSnopPsSn
+img.indiafilings.com	TRUE	/	FALSE	1999999999	__cf_bm	_68k8wI_lgQKxuNXN3Unw_Vo_50x6WdLPLsYEp6g_S0-1779904419.0252736-1.0.1.1-sleISr5hysSHa.GzsXrGaMovnocQDfSTB_LuBSAJoM6s9FDCwHRd1Uzipj20vk269GimkzTjjS9eenFj.LeBABXPh_AYALm4AkG7TQZ2bKy0YDMcqgFiWsAzgCqgbvYT
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.indiafilings.com	TRUE	/	FALSE	1999999999	AWSALB	yezuy3t1RIwIw9oIrCIg55bMSoOoIJcsenbDscFnE8KXHoTJaEv9HSdmgFcuMSNfmIs2iTjZL1jk3CFijgHH3VlCtRw4n/KwsJ/ELABERKhnbpe9uFnX3oZhN16X
+www.indiafilings.com	TRUE	/	FALSE	1999999999	AWSALBCORS	yezuy3t1RIwIw9oIrCIg55bMSoOoIJcsenbDscFnE8KXHoTJaEv9HSdmgFcuMSNfmIs2iTjZL1jk3CFijgHH3VlCtRw4n/KwsJ/ELABERKhnbpe9uFnX3oZhN16X
+www.indiafilings.com	TRUE	/	FALSE	1999999999	SameSite	None
+
